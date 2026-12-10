@@ -41,13 +41,7 @@ const Projects = () => {
             live: "https://react-dom-project.vercel.app/",
             github: "https://github.com/adithyaaneesh/react-dom-project",
           },
-          {
-            img: "/images/p4.png",
-            title: "Organic Store (Team Project)",
-            tech: "HTML | CSS | JavaScript",
-            live: "#",
-            github: "https://github.com/arathyrajeesh/ecommerce-mini-project",
-          },
+          
         ].map((project, index) => (
           <div
             key={index}
