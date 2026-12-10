@@ -16,7 +16,7 @@ const Resume = () => {
             <div className='mt-10' data-aos="zoom-in" data-aos-anchor-placement="top-center">
                 <ResumeCard 
                     icon={BsDatabase} 
-                    role="Python Full-Stack Trainer" 
+                    role="Senior Python Full-Stack Trainer" 
                     date='Jan 2026 - Present'
                     description="Deliver hands-on training in Python full-stack development, covering Django, REST APIs, React, and 
                     database management. Mentor students through real-world projects, code reviews, and best practices in full-stack 
