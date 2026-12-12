@@ -22,10 +22,10 @@ const Projects = () => {
           },
           {
             img: "/images/p1.png",
-            title: "Swiggy-API",
-            tech: "Django | DRF | PayPal",
-            live: "#",
-            github: "https://github.com/adithyaaneesh/swiggy_api",
+            title: "Wheelzy",
+            tech: "Django | DRF | Razorpay",
+            live: "https://wheelzy-x8k2.onrender.com",
+            github: "https://github.com/adithyaaneesh/django_wheelzy",
           },
           {
             img: "/images/p2.png",

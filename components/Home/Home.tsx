@@ -10,7 +10,7 @@ import ClientReview from './ClientReview/ClientReview';
 import Blog from './Blog/Blog';
 import Contact from './Contact/Contact';
 
-import 'aos/dist/aos.css';
+// import 'aos/dist/aos.css';
 
 export default function Home() {
   useEffect(() => {

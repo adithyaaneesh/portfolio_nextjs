@@ -54,11 +54,11 @@ const skills = [
         icon:<SiMysql/>,
         percentage:86,
     },
-    {
-        name:'Mongo DB',
-        icon:<SiMongodb/>,
-        percentage:86,
-    },
+    // {
+    //     name:'Mongo DB',
+    //     icon:<SiMongodb/>,
+    //     percentage:86,
+    // },
     {
         name:'Git',
         icon:<SiGit/>,
