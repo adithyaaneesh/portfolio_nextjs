@@ -1,6 +1,6 @@
 'use client'
 import React from 'react'
-import { SiBootstrap, SiCss3, SiDjango, SiGit, SiGithub, SiHtml5, SiJavascript, SiMongodb, SiMysql, SiPython, SiReact, SiRedux, SiTailwindcss } from 'react-icons/si'
+import { SiBootstrap, SiCss3, SiDjango, SiGit, SiGithub, SiHtml5, SiJavascript, SiMongodb, SiMysql, SiPostgresql, SiPython, SiReact, SiRedux, SiTailwindcss } from 'react-icons/si'
 import Tilt from 'react-parallax-tilt'
 
 const skills = [
@@ -54,11 +54,11 @@ const skills = [
         icon:<SiMysql/>,
         percentage:86,
     },
-    // {
-    //     name:'Mongo DB',
-    //     icon:<SiMongodb/>,
-    //     percentage:86,
-    // },
+    {
+        name:'PostgreSQL',
+        icon:<SiPostgresql/>,
+        percentage:86,
+    },
     {
         name:'Git',
         icon:<SiGit/>,
